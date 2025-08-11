@@ -1,0 +1,379 @@
+/* Estilos para la página de Geargori */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Navegación */
+.navegacion {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.navegacion h1 {
+    margin: 0 0 20px 0;
+    font-size: 24px;
+}
+
+.navegacion ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navegacion li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.navegacion a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #555;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.navegacion a:hover {
+    background-color: #777;
+}
+
+/* Emprendimiento Geargori - Azul, celeste y blanco */
+.emprendimiento.geargori {
+    background: linear-gradient(135deg, #0066FF, #87CEEB, #E0F6FF, #FFFFFF);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.emprendimiento.geargori h1 {
+    color: #000080;
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.emprendimiento.geargori h2 {
+    color: #4169E1;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.descripcion {
+    background: linear-gradient(145deg, #FFFFFF, #F0F8FF);
+    padding: 30px;
+    border-radius: 20px;
+    margin: 30px auto;
+    max-width: 900px;
+    font-size: 18px;
+    text-align: justify;
+    box-shadow: 0 8px 25px rgba(65, 105, 225, 0.3);
+    border: 3px solid #4169E1;
+    line-height: 1.8;
+}
+
+.video {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.video h3 {
+    color: white;
+    background: linear-gradient(45deg, #000080, #4169E1);
+    padding: 25px;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 28px;
+    box-shadow: 0 6px 15px rgba(0, 0, 128, 0.4);
+    margin-bottom: 25px;
+}
+
+.video iframe {
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(65, 105, 225, 0.4);
+    border: 4px solid #4169E1;
+}
+
+.fotos {
+    margin: 50px 0;
+}
+
+.fotos h3 {
+    text-align: center;
+    color: white;
+    background: linear-gradient(45deg, #000080, #4169E1);
+    padding: 25px;
+    border-radius: 20px;
+    font-size: 28px;
+    margin-bottom: 40px;
+    box-shadow: 0 6px 15px rgba(0, 0, 128, 0.4);
+}
+
+.foto {
+    background: linear-gradient(145deg, #FFFFFF, #F0F8FF);
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 500px;
+    box-shadow: 0 8px 25px rgba(65, 105, 225, 0.3);
+    border: 3px solid #4169E1;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.foto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(65, 105, 225, 0.4);
+}
+
+.foto iframe {
+    border-radius: 15px;
+    margin-bottom: 15px;
+    border: 3px solid #4169E1;
+}
+
+.foto p {
+    font-size: 16px;
+    color: #000080;
+    font-weight: bold;
+    margin: 15px 0;
+    line-height: 1.4;
+}
+
+.informacion-adicional {
+    background: linear-gradient(145deg, #FFFFFF, #F0F8FF);
+    padding: 35px;
+    border-radius: 20px;
+    margin: 50px auto;
+    max-width: 800px;
+    box-shadow: 0 8px 25px rgba(65, 105, 225, 0.3);
+    border: 3px solid #4169E1;
+}
+
+.informacion-adicional h3 {
+    color: #000080;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #4169E1;
+    padding-bottom: 15px;
+}
+
+.detalles {
+    display: grid;
+    gap: 20px;
+}
+
+.detalles p {
+    background: linear-gradient(90deg, #E6F3FF, #B3D9FF);
+    padding: 18px;
+    border-radius: 12px;
+    border-left: 6px solid #4169E1;
+    font-size: 16px;
+    margin: 0;
+    transition: transform 0.2s;
+}
+
+.detalles p:hover {
+    transform: translateX(5px);
+}
+
+.detalles strong {
+    color: #000080;
+}
+
+.caracteristicas-app {
+    background: linear-gradient(145deg, #FFFFFF, #F0F8FF);
+    padding: 35px;
+    border-radius: 20px;
+    margin: 50px auto;
+    max-width: 1000px;
+    box-shadow: 0 8px 25px rgba(65, 105, 225, 0.3);
+    border: 3px solid #4169E1;
+}
+
+.caracteristicas-app h3 {
+    color: #000080;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #4169E1;
+    padding-bottom: 15px;
+}
+
+.caracteristicas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.caracteristica {
+    background: linear-gradient(135deg, #E6F3FF, #B3D9FF);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    border: 2px solid #4169E1;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.caracteristica:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(65, 105, 225, 0.3);
+}
+
+.caracteristica h4 {
+    color: #000080;
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.caracteristica p {
+    color: #003366;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.beneficios {
+    background: linear-gradient(145deg, #FFFFFF, #F0F8FF);
+    padding: 35px;
+    border-radius: 20px;
+    margin: 50px auto;
+    max-width: 900px;
+    box-shadow: 0 8px 25px rgba(65, 105, 225, 0.3);
+    border: 3px solid #4169E1;
+}
+
+.beneficios h3 {
+    color: #000080;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #4169E1;
+    padding-bottom: 15px;
+}
+
+.beneficios-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.beneficio {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, #E6F3FF, #CCE7FF);
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 6px solid #4169E1;
+    transition: transform 0.3s;
+}
+
+.beneficio:hover {
+    transform: translateX(10px);
+}
+
+.beneficio .icono {
+    font-size: 40px;
+    margin-right: 20px;
+    min-width: 60px;
+}
+
+.beneficio .contenido h4 {
+    color: #000080;
+    font-size: 18px;
+    margin: 0 0 8px 0;
+    font-weight: bold;
+}
+
+.beneficio .contenido p {
+    color: #003366;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navegacion li {
+        display: block;
+        margin: 5px 0;
+    }
+    
+    .emprendimiento.geargori h1 {
+        font-size: 36px;
+    }
+    
+    .emprendimiento.geargori h2 {
+        font-size: 24px;
+    }
+    
+    .video iframe {
+        width: 100%;
+        height: 250px;
+    }
+    
+    .foto iframe {
+        width: 100%;
+        height: 200px;
+    }
+    
+    .descripcion, .informacion-adicional, .caracteristicas-app, .beneficios {
+        margin: 20px 10px;
+        padding: 25px;
+    }
+    
+    .caracteristicas-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .beneficio {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .beneficio .icono {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .emprendimiento.geargori {
+        padding: 20px 10px;
+    }
+    
+    .video h3, .fotos h3 {
+        font-size: 22px;
+        padding: 20px;
+    }
+    
+    .foto {
+        margin: 20px 5px;
+        padding: 20px;
+    }
+    
+    .emprendimiento.geargori h1 {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+    
+    .emprendimiento.geargori h2 {
+        font-size: 20px;
+    }
+    
+    .caracteristica, .beneficio {
+        padding: 20px;
+    }
+}
